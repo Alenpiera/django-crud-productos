@@ -1,0 +1,1 @@
+https://github.com/Alenpiera/django-crud-productos

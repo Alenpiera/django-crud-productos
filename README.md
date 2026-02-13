@@ -21,7 +21,8 @@ Sigue estos pasos para ejecutar el proyecto en tu computadora local:
 
 1. Clonar el repositorio
 
-git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
+git clone [https://github.com/Alenpiera/django-crud-productos.git](https://github.com/Alenpiera/django-crud-productos.git)
+
 cd crud_django
 
 2. Crear y activar el entorno virtual
